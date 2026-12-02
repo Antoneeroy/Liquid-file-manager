@@ -16,8 +16,8 @@ android {
     applicationId = "com.aistudio.liquidfiles.vxtrnq"
     minSdk = 26
     targetSdk = 36
-    versionCode = 3
-    versionName = "1.2.0"
+    versionCode = 4
+    versionName = "1.2.1"
 
     // Configurable AdMob IDs & Privacy URL (Defaults to official Google Test Ad Unit IDs in dev builds)
     val admobAppId = System.getenv("ADMOB_APP_ID")?.takeIf { it.isNotBlank() } ?: "ca-app-pub-3940256099942544~3347511713"
